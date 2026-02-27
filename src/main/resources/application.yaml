@@ -1,0 +1,25 @@
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: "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"
+      model-name: gpt-4o
+      proxy:
+        host: "www-proxy.us.oracle.com"
+        port: 80
+        type: HTTP  # or SOCKS
+    embedding-model:
+      api-key: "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"
+      model-name: text-embedding-3-small
+      proxy:
+        host: "www-proxy.us.oracle.com"
+        port: 80
+        type: HTTP
+  easy-rag:
+    path-to-documents: "/Users/nsyamala/Documents/MyKnowledgeBase"
+    reuse-ingested-documents: true
+
+
+logging:
+  level:
+    dev.langchain4j: DEBUG
+    com.oracle.ai.adf.rag: DEBUG
